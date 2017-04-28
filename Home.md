@@ -24,6 +24,8 @@ This wiki is designed to help you install, configure and troubleshoot issues wit
 </p>
 
 ### Need help?
-The information on the wiki pages accessible through the sidebar on the right **may contain answers to your questions**. Please read them. **If you still have an issue**, join our [Discord server](http://discord.gg/bots).
+The information on the wiki pages accessible through the sidebar on the right may contain answers to your questions.
 
-[![Discord](https://discordapp.com/api/guilds/129489631539494912/widget.png)](http://discord.gg/bots)
+**Please read them!**
+
+**If you still have an issue**, then post it on the [Issue tracker](https://github.com/DiscordMusicBot/MusicBot/issues).

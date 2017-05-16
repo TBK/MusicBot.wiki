@@ -2,10 +2,9 @@
 <img src="http://i.imgur.com/WKG0qo0.png">
 </p>
 
-To update the bot, open the **console** (Linux)/**Terminal** (OSX)/**Git Bash** (Windows) and run the following command:
+To update the bot, simply delete the Docker container and pull the latest image:
 
-    git pull
+    docker docker rm -f musicbot
+    docker run -d --name musicbot DiscordMusicBot/MusicBot
 
-If you **did not** originally follow our updated guides that require cloning via Git, this command will not work for you. Instead, reinstall the bot properly using the appropriate guide for your operating system on this wiki.
-
-**Make sure to ALWAYS update your dependencies after updating the bot.**
+Remember afterwards to either mount the config folder as a volume or copy the folder with files inside the container.

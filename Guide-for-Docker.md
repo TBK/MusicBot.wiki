@@ -8,7 +8,7 @@
 
 The only requirement is that you have [Docker](https://docs.docker.com/engine/installation/) installed.
 
-## 2: Docker image
+## 2: Download
 
 **Download the latest version of the MusicBot using the following commands in terminal**:
 

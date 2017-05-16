@@ -28,4 +28,4 @@ The information on the wiki pages accessible through the sidebar on the right ma
 
 **Please read them!**
 
-**If you still have an issue**, then post it on the [Issue tracker](https://github.com/DiscordMusicBot/MusicBot/issues).
+**If you still have an issue**, then post it on the [Issue tracker](https://github.com/DiscordMusicBot/MusicBot/issues) or join the [Discord Server](https://discord.gg/kfxaSme).

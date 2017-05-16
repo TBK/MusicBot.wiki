@@ -4,7 +4,7 @@ This wiki is designed to help you install, configure and troubleshoot issues wit
 **Please read the pages on the sidebar to the right** if you have questions or issues.
 
 
-<h1 align="center">Installation Guides</h1>
+<h1 align="center">Setup Guides</h1>
 
 <p align="center">
 <a href="https://github.com/DiscordMusicBot/MusicBot/wiki/Guide-for-Docker"><img src="http://i.imgur.com/L6WQOD2.png"></a>

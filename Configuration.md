@@ -2,11 +2,11 @@
 <img src="http://i.imgur.com/lUGD3uG.png">
 </p>
 
-This page gives information on how to **configure** the MusicBot. When you install the bot, you will get a file inside the `config` folder named `example_options.ini`. You should open this file, **configure the options within**, and then **save it as a new file** called `options.ini`.
+This page gives information on how to **configure** the MusicBot. When you install the bot, you will get a file inside the `config` folder named `example_config.ini`. You should open this file, **configure the options within**, and then **save it as a new file** called `config.ini`.
 
-If the bot does not detect the `options.ini` file when it starts, then it will automatically copy it into your folder. **For Windows users**, please note that file extensions are **hidden by default**, so you may just need to save the file as `options` if you are having difficulty - the `.ini` may be hidden.
+If the bot does not detect the `config.ini` file when it starts, then it will automatically copy it into your folder. **For Windows users**, please note that file extensions are **hidden by default**, so you may just need to save the file as `options` if you are having difficulty - the `.ini` may be hidden.
 
-**Do not edit any configuration file using Notepad or other basic text editors, otherwise it will break. Use something like [Notepad++](https://notepad-plus-plus.org/download/)** (Windows) **or [Atom](https://atom.io/)** (Windows/Mac/Linux).
+**Do not edit any configuration file using Notepad or other basic text editors, otherwise it will break. Use something like [Notepad++](https://notepad-plus-plus.org/download/)** (Windows) **or [VS Code](https://code.visualstudio.com/)** (Windows/Mac/Linux).
 
 ***
 

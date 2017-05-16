@@ -2,15 +2,22 @@
 <img src="http://i.imgur.com/xSwNPI2.png">
 </p>
 
-This page gives information on how to setup **permissions**. When you install the bot, you will get a file inside the `config` folder named `example_permissions.ini`. This option contains an **example set** of permissions. Edit it, and then **save it as a new file** called `permissions.ini`.
+This page gives information on how to setup **permissions**.
 
-**For Windows users**, please note that file extensions are **hidden by default**, so you may just need to save the file as `permissions` if you are having difficulties - the `.ini` may be hidden.
+When you install the bot, you will get a file inside the `config` folder named `example_permissions.ini`.
+This option contains an **example set** of permissions. Edit it, and then **save it as a new file** called `permissions.ini`.
 
-**Do not edit any configuration file using Notepad or other basic text editors, otherwise it will break. Use something like [Notepad++](https://notepad-plus-plus.org/download/)**.
+_**For Windows users**, please note that file extensions are **hidden by default**, so you may just need to save the file as `permissions` if you are having difficulties - the `.ini` may be hidden._
+
+**Do not edit any configuration file using Notepad or other basic text editors, otherwise it will break. Use something like [Notepad++](https://notepad-plus-plus.org/download/) or [VS Code](https://code.visualstudio.com/)**.
 
 ***
 
-The permissions file contains **multiple sections**. The `[Default]` section should **not be renamed**. It contains the default permissions for users of the bot that are not the owner. **Each section is a group**. A user's roles do not allow them to have full permissions to use the bot, **this file does**.
+The permissions file contains **multiple sections**.
+
+The `[Default]` section should **not be renamed**. It contains the default permissions for users of the bot that are not the owner.
+
+**Each section is a group**. A user's roles do not allow them to have full permissions to use the bot, **this file does**.
 
 ### Control what commands a group can use
 **Add it** in the `CommandWhitelist` section of the group. Each command should be separated by **spaces**. For example, to allow a group to use `!play` and `!skip` only:

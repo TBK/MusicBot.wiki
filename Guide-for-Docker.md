@@ -10,7 +10,7 @@ The only requirement is that you have [Docker](https://docs.docker.com/engine/in
 
 ## 2: Docker image
 
-You do not require anything else. **Download and navigate into the latest version of the MusicBot using the following commands**:
+**Download the latest version of the MusicBot using the following commands in terminal**:
 
     docker pull DiscordMusicBot/MusicBot:latest
 

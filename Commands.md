@@ -2,7 +2,10 @@
 <img src="http://i.imgur.com/XM9wM2Z.png">
 </p>
 
-This is a list of the **commands** that can be used to control the MusicBot. You **cannot** use commands in private messages. Every command starts with the prefix that you [configured](https://github.com/Just-Some-Bots/MusicBot/wiki/Configuration/). This page assumes your prefix is `!`, the default.
+This is a list of the **commands** that can be used to control the MusicBot.
+You **cannot** use commands in private messages.
+
+Every command starts with the prefix that you [configured](https://github.com/DiscordMusicBot/MusicBot/wiki/Configuration/). This page assumes your prefix is `!`, the default.
 
 ***
 
@@ -51,6 +54,7 @@ Prints the currently playing song in the chat.
 ---
 
 ### `!skip`
+### `!skip f`
 Vote to skip the current song, or if you're the owner, skip the current song.
 
 Skip settings may vary, but the two conditions are either a static number of votes required, or a percent of undefeaned users in voice chat.  These values are set by the owner, and the bot will announce how many votes are required to skip when the command is used.  As previously stated, the owner can skip at any time.
@@ -114,8 +118,8 @@ Search through `amount` of messages and remove any sent by the bot.  If the bot 
 
 ---
 
-### `!blacklist <status> <@user1>...`
-Add or remove users from the bot blacklist.  Blacklisted users cannot use any bot commands.  This overrides any permissions settings set in `permissions.ini`.  The owner cannot be blacklisted.  Multiple users can be specified in the command.
+### `!ban <status> <@user1>...`
+Add or remove users from the list of banned users.  Banned users cannot use any bot commands.  This overrides any permissions settings set in `permissions.ini`.  The owner cannot be banned.  Multiple users can be specified in the command.
 
 **Note:** Remember to @mention the user when using this command.
 

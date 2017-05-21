@@ -2,23 +2,24 @@
 <img src="http://i.imgur.com/lUGD3uG.png">
 </p>
 
-This page gives information on how to **configure** the MusicBot. When you install the bot, you will get a file inside the `config` folder named `example_config.ini`. You should open this file, **configure the options within**, and then **save it as a new file** called `config.ini`.
+This page gives information on how to **configure** the MusicBot.
 
-If the bot does not detect the `config.ini` file when it starts, then it will automatically copy it into your folder. **For Windows users**, please note that file extensions are **hidden by default**, so you may just need to save the file as `options` if you are having difficulty - the `.ini` may be hidden.
+When you install the bot, you will get a file inside the `config` folder named `example_config.ini`.
 
-**Do not edit any configuration file using Notepad or other basic text editors, otherwise it will break. Use something like [Notepad++](https://notepad-plus-plus.org/download/)** (Windows) **or [VS Code](https://code.visualstudio.com/)** (Windows/Mac/Linux).
+You should open this file, **configure the options within**, and then **save it as a new file** called `config.ini`.
+
+If the bot does not detect the `config.ini` file when it starts, then it will automatically copy it into your folder. 
+
+***Windows users please note that file extensions are hidden by default, so you may just need to save the file as `options` if you are having difficulty - the `.ini` may be hidden.***
+
+**Do not edit any configuration file using Notepad or other basic text editors, otherwise it will break.
+Use something like [Notepad++](https://notepad-plus-plus.org/download/)** (Windows) **or [VS Code](https://code.visualstudio.com/)** (Windows/Mac/Linux).
 
 ***
 
 ## Credentials
 
-If you are using a **normal user account** for your bot, add a **semi-colon** at the start of the `Token =` line and **remove** the semi-colons at the start of the the lines for `Email =` and `Password =`. You should enter the accounts email and password after the equal signs of the appropriate lines. For example:
-
-    ;Token =
-    Email = hello@hello.com
-    Password = test
-
-If you are using a **bot account**, which you **should be using**, you **do not** have to change anything from the example options file. The `Token =` line should **not** have a semi-colon at the start, while the `Email =` and `Password =` line should. You should enter the bot account's **token** after `Token =`. For example:
+Using a [**bot account**](https://discordapp.com/developers/applications/me) enter the bot account's **token** after `Token =`. For example:
 
     Token = MTc0ODcyPOWyNzg3MzYzODQx.DlaYdr.9PuLx1x9LAS979axVXTVfrRE5nL
 

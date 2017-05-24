@@ -6,7 +6,7 @@
 
 ## 1: Dependencies
 
-The only requirement is that you have [Docker](https://docs.docker.com/engine/installation/){:target="_blank"} installed.
+The only requirement is that you have [Docker](https://docs.docker.com/engine/installation/) installed.
 
 ## 2: Download
 
@@ -36,6 +36,6 @@ To stop MusicBot, run the following command:
 
 ## Docker Management
 
-If you host Docker locally then it is highly recommended that you use [Kitematic](https://github.com/docker/kitematic){:target="_blank"} to manage your Docker containers and images.
+If you host Docker locally then it is highly recommended that you use [Kitematic](https://github.com/docker/kitematic) to manage your Docker containers and images.
 
-For remote manage then a management interface like [Portainer](http://portainer.io/){:target="_blank"} is recommended.
+For remote manage then a management interface like [Portainer](http://portainer.io/) is recommended.

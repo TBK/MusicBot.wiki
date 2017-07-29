@@ -2,7 +2,7 @@ MusicBot is available under the [MIT License](https://choosealicense.com/license
 
 ## Prerequisites
 * Python 3.5 or higher
-* A development environment. This can be a full-fledged Python IDE, such as [PyCharm](https://www.jetbrains.com/pycharm/). Since the development we will be doing is fairly light, using an advanced text and code editor such as [Atom](https://atom.io/) works too
+* A development environment. This can be a full-fledged Python IDE, such as [PyCharm](https://www.jetbrains.com/pycharm/). Since the development we will be doing is fairly light, using an advanced text and code editor such as [VS Code](https://code.visualstudio.com/) works too.
 * Basic knowledge of Python development. If you don't know the basics of Python, do not try and modify this bot
 * Knowledge of `asyncio` and the asynchronous features introduced in Python 3.5 are **very important**
 * Knowledge of [`discord.py`](https://github.com/Rapptz/discord.py). Documentation is here: http://discordpy.readthedocs.io/en/latest/api.html

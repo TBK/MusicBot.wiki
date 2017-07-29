@@ -8,8 +8,8 @@ This wiki is designed to help you install, configure and troubleshoot issues wit
 
 <p align="center">
 <a href="https://github.com/DiscordMusicBot/MusicBot/wiki/Guide-for-Docker"><img src="http://i.imgur.com/L6WQOD2.png"></a>
-<a href="https://github.com/DiscordMusicBot/MusicBot/wiki/Guide-for-Windows"><img src="http://i.imgur.com/H3c2tJ8.png"></a>
 <a href="https://github.com/DiscordMusicBot/MusicBot/wiki/Guide-for-Raspbian"><img src="http://i.imgur.com/v8FctVF.png"></a>
+<a href="https://github.com/DiscordMusicBot/MusicBot/wiki/Guide-for-Windows"><img src="http://i.imgur.com/H3c2tJ8.png"></a>
 </p>
 
 

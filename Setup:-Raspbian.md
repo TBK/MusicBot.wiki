@@ -2,7 +2,7 @@
 <img src="http://i.imgur.com/v8FctVF.png">
 </p>
 
-<h1 align="center">Raspbian (Raspberry Pi 2 or 3 B)</h1>
+<h1 align="center">(Raspberry Pi 2 or 3 B)</h1>
 <p align="center">Some information may not be applicable to other Raspberry Pis.</p>
 <p align="center">This guide assumes that you have knowledge of how to connect to your Raspberry Pi using an SSH and (S)FTP client.</p>
 

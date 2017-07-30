@@ -1,8 +1,6 @@
 <p align="center">
 <img src="http://i.imgur.com/H3c2tJ8.png">
 </p>
-
-<h1 align="center">Windows 7 and above</h1>
 <p align="center">Some information may not be applicable to older versions of Windows.</p>
 
 ## 1: Dependencies

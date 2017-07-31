@@ -8,7 +8,7 @@
 
 The primary requirement is that you have [Docker](https://docs.docker.com/engine/installation/) installed.
 
-You will also need _curl and bsdtar (libarchive / libarchive-tools)_ to follow this guide.
+You will also need `curl` and `bsdtar` (libarchive / libarchive-tools) to follow this guide.
 
 ## 2: Download
 

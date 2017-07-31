@@ -6,6 +6,6 @@ To update the bot, simply delete the Docker container and pull the latest image:
 
     docker rm -f musicbot
     docker pull DiscordMusicBot/MusicBot
-    docker run -d --name musicbot DiscordMusicBot/MusicBot
+    docker run -d --name musicbot DiscordMusicBot/MusicBot -v $(pwd)/config:/musicBot/config
 
 Remember afterwards to either mount the config folder as a volume or copy the folder with files inside the container.

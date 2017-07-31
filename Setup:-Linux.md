@@ -35,7 +35,7 @@ Inside the bot's folder is another folder called `config`. Open it, and then ope
 
 Now run the following command to start the bot:
 
-    docker run -d --name musicbot DiscordMusicBot/MusicBot -v $(pwd)/config:/musicBot/config
+    docker run -d --name musicbot discordmusicbot/musicbot -v $(pwd)/config:/musicBot/config
 
 If you want the Docker container to be named something other then `musicbot` then alter the name after the `--name` parameter.
 

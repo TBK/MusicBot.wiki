@@ -26,7 +26,7 @@ Download and extract the config folder:
 
     curl -#L https://github.com/DiscordMusicBot/MusicBot/releases/download/1.9.9/MusicBot-config.zip | bsdtar -xf-
 
-**NEVER delete or rename any of these files!!!**.
+**NEVER delete or rename any of these files!!!**
 
 
 Inside the bot's folder is another folder called `config`. Open it, and then open the `example_options.ini` file. This is the file containing the **bot's settings**. All options are explained in the file. **Make sure you save the file as options.ini after editing**. If you need help, read the [configuration page](https://github.com/DiscordMusicBot/MusicBot/wiki/Configuration).

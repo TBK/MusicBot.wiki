@@ -35,7 +35,7 @@ Inside the bot's folder is another folder called `config`. Open it, and then ope
 
 Now run the following command to start the bot:
 
-    docker run -d --name -v $(pwd)/config:/musicBot/config musicbot discordmusicbot/musicbot
+    docker run -d --name musicbot -v $(pwd)/config:-v $(pwd):/usr/src/musicbot/config discordmusicbot/musicbot
 
 If you want the Docker container to be named something other then `musicbot` then alter the name after the `--name` parameter.
 
@@ -44,9 +44,3 @@ If you want the Docker container to be named something other then `musicbot` the
 To stop MusicBot, run the following command: 
 
     docker kill $(docker ps -q -f ancestor=musicbot)
-
-## Docker Management
-
-If you host Docker locally then it is highly recommended that you use [Kitematic](https://github.com/docker/kitematic) to manage your Docker containers and images.
-
-For remote manage then a management interface like [Portainer](http://portainer.io/) is recommended.

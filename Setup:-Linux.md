@@ -6,7 +6,9 @@
 
 ## 1: Dependencies
 
-The only requirement is that you have [Docker](https://docs.docker.com/engine/installation/) installed.
+The primary requirement is that you have [Docker](https://docs.docker.com/engine/installation/) installed.
+
+You will also need _curl and bsdtar (libarchive / libarchive-tools)_ to follow this guide.
 
 ## 2: Download
 
@@ -18,7 +20,14 @@ The only requirement is that you have [Docker](https://docs.docker.com/engine/in
 
 > **At this point you should [create a bot account](https://github.com/DiscordMusicBot/MusicBot/wiki/FAQ#how-do-i-create-a-bot-account) and [add it to your server](https://github.com/DiscordMusicBot/MusicBot/wiki/FAQ#how-do-i-add-my-bot-account-to-a-server)**.
 
-The folder we're in contains all of the bots files. **Do not delete or rename any files/folders**. We now need to configure the bot.
+On your system create a folder for your bot, e.g. `/root/discordmusicbot/` and `cd` into this directory.
+
+Download and extract the config folder:
+
+    curl -#L https://github.com/DiscordMusicBot/MusicBot/releases/download/1.9.9/MusicBot-config.zip | bsdtar -xf-
+
+**NEVER delete or rename any of these files!!!**.
+
 
 Inside the bot's folder is another folder called `config`. Open it, and then open the `example_options.ini` file. This is the file containing the **bot's settings**. All options are explained in the file. **Make sure you save the file as options.ini after editing**. If you need help, read the [configuration page](https://github.com/DiscordMusicBot/MusicBot/wiki/Configuration).
 
@@ -27,6 +36,8 @@ Inside the bot's folder is another folder called `config`. Open it, and then ope
 Now run the following command to start the bot:
 
     docker run -d --name musicbot DiscordMusicBot/MusicBot -v $(pwd)/config:/musicBot/config
+
+If you want the Docker container to be named something other then `musicbot` then alter the name after the `--name` parameter.
 
 ## Stop
 

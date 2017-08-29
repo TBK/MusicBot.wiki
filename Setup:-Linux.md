@@ -14,7 +14,7 @@ You will also need `curl` and `bsdtar` (libarchive / libarchive-tools) to follow
 
 **Download the latest version of the MusicBot using the following commands in terminal**:
 
-    docker pull DiscordMusicBot/MusicBot:latest
+    docker pull discordmusicbot/musicbot:latest
 
 ## 3: Configure
 

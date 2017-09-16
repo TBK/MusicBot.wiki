@@ -53,7 +53,7 @@ To play a YouTube playlist with the bot, ensure you use the correct URL for the 
 **No**, but it will very soon.
 
 ### Can I modify the bot?
-**Yes**, [read here](https://github.com/Just-Some-Bots/MusicBot/wiki/Modification/).
+**Yes**, [read here](https://github.com/DiscordMusicBot/MusicBot/wiki/Modification).
 
 ### Can I play a YouTube "Mix"?
 **No**. Only user playlists are supported by the bot, YouTube's generated playlists do not count as this.

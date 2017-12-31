@@ -19,7 +19,7 @@ The bot requires **other software** installed on your Raspberry Pi. Run these co
     sudo apt-get install libssl-dev openssl
     sudo apt-get install build-essential unzip -y
     sudo apt-get install software-properties-common -y
-    sudo add-apt-repository ppa:fkrull/deadsnakes -y
+    sudo add-apt-repository ppa:deadsnakes -y
     sudo add-apt-repository ppa:mc3man/trusty-media -y
     sudo add-apt-repository ppa:chris-lea/libsodium -y
     sudo apt-get install libopus-dev libffi-dev libsodium-dev
